@@ -1,1 +1,1 @@
-Welcome to the TalkingWalls wiki!
+Welcome to the Talking Walls wiki!
